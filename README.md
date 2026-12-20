@@ -26,6 +26,7 @@ The maqamat supported in this app are:
 20. Harab
 21. Suznak
 22. Ushak Masri
+23. Hijaz Kar Kurd
 
 ## Usage
 Currently in search for a test group.  If interested, shoot me an [email](mailto:fbmsolutions.apps@gmail.com)
