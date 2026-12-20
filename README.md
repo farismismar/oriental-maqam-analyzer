@@ -11,22 +11,23 @@ The maqamat supported in this app are:
 5. Saba
 6. Ajam
 7. Hijaz (Diwan/oriental, Hijaz, and Hijaz Kar)
-8. Sikah
+8. Hijaz Kar Kurd
 9. Pentatonic
-10. Sikah Baladi (Hijaz Ghareeb)
-11. Jiharkah (Egyptian)
-12. Huzam
-13. Bu-Ata
-14. La-Mi
-15. Saba Zamzam
-16. Baste Negar
-17. Nawa Athar
-18. Dasht
-19. Hussaini
-20. Harab
-21. Suznak
-22. Ushak Masri
-23. Hijaz Kar Kurd
+10. Sikah
+11. Sikah Baladi (Hijaz Ghareeb)
+12. Jiharkah (Egyptian)
+13. Panchkah
+14. Huzam
+15. Bu-Ata
+16. La-Mi
+17. Saba Zamzam
+18. Baste Negar
+19. Nawa Athar
+20. Dasht
+21. Hussaini
+22. Harab
+23. Suznak
+24. Ushak Masri
 
 ## Usage
 Currently in search for a test group.  If interested, shoot me an [email](mailto:fbmsolutions.apps@gmail.com)
