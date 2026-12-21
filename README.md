@@ -70,4 +70,5 @@ Currently in search for a test group for the paid version on Google Play.  If in
 | 6.5.103| Nov 9, 2026 | Minor tweaks |
 | 6.6 | Nov 19, 2026 | Improvements and tweaks |
 | 6.7 | Nov 20, 2026 | Dual mode: human solo vs instruments |
-| 8.0 | Dec 16, 2026 | New engine and improved UI with selection.  Uploaded to Apple and Google app stores.
+| 7.0 | Dec 1, 2026 | Experimental.
+| 8.0 | Dec 16, 2026 | Production: New engine and improved UI with selection.  Uploaded to Apple and Google app stores.
