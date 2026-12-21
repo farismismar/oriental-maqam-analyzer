@@ -30,8 +30,7 @@ The maqamat supported in this app are:
 24. Ushak Masri
 
 ## Usage
-Currently in search for a test group.  If interested, shoot me an [email](mailto:fbmsolutions.apps@gmail.com)
- and tell me which platform you are interested in.  Spots are limited.
+Currently in search for a test group for the paid version on Google Play.  If interested, shoot me an [email](mailto:fbmsolutions.apps@gmail.com) from your Google Play e-mail address.  Spots are limited.
 
 # Version History
 | Version |  Date  | Changes |
