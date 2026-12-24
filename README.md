@@ -28,6 +28,7 @@ The maqamat supported in this app are:
 22. Harab
 23. Suznak
 24. Ushak Masri
+25. Bayati Shuri
 
 ## Usage
 Currently in search for a test group for the paid version on Google Play.  If interested, shoot me an [email](mailto:fbmsolutions.apps@gmail.com) from your Google Play e-mail address.  Spots are limited.
